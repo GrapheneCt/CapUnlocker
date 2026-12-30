@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.33026.149
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CapUnlocker", "CapUnlocker\CapUnlocker.vcxproj", "{D510DE8F-A696-4BEB-AF0D-D52F344EE3B6}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CapUnlocker_test", "CapUnlocker_test\CapUnlocker_test.vcxproj", "{6F59A440-60CE-447D-BB54-650130F3E26E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|PSVita = Debug|PSVita
+		Release|PSVita = Release|PSVita
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D510DE8F-A696-4BEB-AF0D-D52F344EE3B6}.Debug|PSVita.ActiveCfg = Debug|PSVita
+		{D510DE8F-A696-4BEB-AF0D-D52F344EE3B6}.Debug|PSVita.Build.0 = Debug|PSVita
+		{D510DE8F-A696-4BEB-AF0D-D52F344EE3B6}.Release|PSVita.ActiveCfg = Release|PSVita
+		{D510DE8F-A696-4BEB-AF0D-D52F344EE3B6}.Release|PSVita.Build.0 = Release|PSVita
+		{6F59A440-60CE-447D-BB54-650130F3E26E}.Debug|PSVita.ActiveCfg = Debug|PSVita
+		{6F59A440-60CE-447D-BB54-650130F3E26E}.Debug|PSVita.Build.0 = Debug|PSVita
+		{6F59A440-60CE-447D-BB54-650130F3E26E}.Release|PSVita.ActiveCfg = Release|PSVita
+		{6F59A440-60CE-447D-BB54-650130F3E26E}.Release|PSVita.Build.0 = Release|PSVita
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D44A3F93-141D-431A-9921-0EBCF66ED34B}
+	EndGlobalSection
+EndGlobal
