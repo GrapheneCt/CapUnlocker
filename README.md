@@ -1,6 +1,9 @@
 # CapUnlocker
 
-Unlocks some non-game capabilities for PS Vita homebrew apps. Currently available:
+Unlocks some non-game capabilities for PS Vita homebrew apps.
+Plugin has been tested only on 3.65.
+
+Currently available:
 
 - Allow mounting some virtual drives like cache0:
 - Allow using 4th core for game applications
