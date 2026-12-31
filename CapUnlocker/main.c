@@ -93,6 +93,17 @@ int module_start(SceSize args, const void * argp)
 	// Allow VM functions
 	taiHookFunctionImportForKernel(KERNEL_PID, &s_hookRef[4], "SceKernelThreadMgr", TAI_ANY_LIBRARY, 0x0B33BC43, strcmp_patched);
 
+	//Fixing Henkaku sins...
+	int swVer = sceKernelSysrootGetSystemSwVersion();
+	if (swVer > 0x03610000)
+	{
+		taiInjectDataForKernel(KERNEL_PID, info.modid, 0, 0x628A, "\x0D\xE0", 2);
+	}
+	else
+	{
+		taiInjectDataForKernel(KERNEL_PID, info.modid, 0, 0x6222, "\x0D\xE0", 2);
+	}
+
 	// Version getter hook
 	info.modid = SCE_UID_INVALID_UID;
 	taiGetModuleInfoForKernel(KERNEL_PID, "SceGps", &info);
@@ -106,17 +117,6 @@ int module_start(SceSize args, const void * argp)
 
 	// RT limit
 	taiInjectDataForKernel(KERNEL_PID, info.modid, 0, 0x36C, "\x0A\xE0", 2);
-
-	//Fixing Henkaku sins...
-	int swVer = sceKernelSysrootGetSystemSwVersion();
-	if (swVer > 0x03610000)
-	{
-		taiInjectDataForKernel(KERNEL_PID, info.modid, 0, 0x628A, "\x0D\xE0", 2);
-	}
-	else
-	{
-		taiInjectDataForKernel(KERNEL_PID, info.modid, 0, 0x6222, "\x0D\xE0", 2);
-	}
 
 	return SCE_KERNEL_START_SUCCESS;
 }
