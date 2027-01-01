@@ -1,7 +1,6 @@
 # CapUnlocker
 
 Unlocks some non-game capabilities for PS Vita homebrew apps.
-Plugin has been tested only on 3.65.
 
 Currently available:
 
